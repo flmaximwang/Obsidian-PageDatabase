@@ -1,0 +1,11 @@
+{
+	"id": "page-database",
+	"name": "Page Database",
+	"version": "0.0.0",
+	"minAppVersion": "1.8.0",
+	"description": "Based on databiew, you can turn your page into an database and merge them to create greater databases.",
+	"author": "Maxim Wang",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": true
+}
